@@ -323,6 +323,22 @@ p{margin:0 0 1em}
 .fixes li::before,.mig-points li::before{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 5.2l2 2 4-4.4' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .path-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
 .path-link{font-weight:600;text-decoration:none}
+/* Zoho apps grid after the CRM path: official logos on white cards */
+.zoho-apps{margin-top:clamp(48px,6vw,72px);padding:clamp(24px,3vw,36px);background:var(--grey);border:1px solid var(--line);border-radius:var(--radius-m)}
+.zoho-apps+.path{margin-top:clamp(56px,7vw,88px)}
+.zoho-apps h3{margin:0;font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.2}
+.zoho-apps-lead{margin:10px 0 24px;max-width:46em;color:var(--muted)}
+.zoho-apps ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.zoho-apps a{position:relative;display:flex;flex-direction:column;gap:12px;height:100%;padding:18px 18px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius-m);color:var(--text);text-decoration:none;font-size:.95rem;line-height:1.45;transition:border-color .2s,box-shadow .2s,transform .2s}
+.zoho-apps a:hover{border-color:rgba(69,62,143,.45);box-shadow:0 10px 24px rgba(44,55,63,.1);transform:translateY(-2px)}
+.zoho-apps img{display:block;height:34px;width:auto;max-width:100%;object-fit:contain;object-position:left center}
+.zoho-app-more{position:absolute;right:16px;bottom:14px;color:var(--red);font-weight:700}
+.zoho-apps a span:first-of-type{padding-right:18px}
+/* fsm.svg has a 240-high viewBox (the others are 296), so shrink it to the same visual size */
+.zoho-apps img[src$="/fsm.svg"]{height:28px}
+.product-logo[src$="/fsm.svg"]{height:32px}
+@media (max-width:1000px){.zoho-apps ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.zoho-apps ul{grid-template-columns:1fr}}
 .path-link:hover span{display:inline-block;transform:translateX(3px)}
 @media (max-width:900px){.path,.path:nth-of-type(even){grid-template-columns:1fr}.path:nth-of-type(even) .path-media{order:0}.path-media img{max-width:420px}}
 @media (max-width:600px){.path-cols{grid-template-columns:1fr}}
