@@ -10,6 +10,13 @@
 ## Products and services
 
 - [Bigin by Zoho CRM implementation](https://zensys.in/service/bigin-by-zoho-crm/): Bigin by Zoho CRM implementation by Zensys, an authorized Zoho partner in Chennai. Pipelines, WhatsApp and email integration, automation, data migration and training.
+- [Zoho CRM implementation](https://zensys.in/service/zoho-crm/): Zoho CRM implementation by Zensys, an authorized Zoho partner in Chennai: sales processes, automation, territories, forecasting, data migration, integration and training.
+- [Zoho Books implementation](https://zensys.in/service/zoho-books/): Zoho Books setup by Zensys, an authorized Zoho partner in Chennai: GST invoicing, e-invoicing, bank reconciliation, expenses, reports, data migration and training.
+- [Zoho Analytics implementation](https://zensys.in/service/zoho-analytics/): Zoho Analytics setup by Zensys, an authorized Zoho partner in Chennai: dashboards and reports across your Zoho apps and other data sources, with training and support.
+- [Zoho Creator implementation](https://zensys.in/service/zoho-creator/): Custom business apps on Zoho Creator, built by Zensys, an authorized Zoho partner in Chennai: forms, workflows, reports, portals and mobile apps, with training and support.
+- [Zoho Flow implementation](https://zensys.in/service/zoho-flow/): Zoho Flow integrations by Zensys, an authorized Zoho partner in Chennai: connect Zoho and other apps, automate workflows between them, with monitoring and support.
+- [Zoho FSM implementation](https://zensys.in/service/zoho-fsm/): Zoho FSM setup by Zensys, an authorized Zoho partner in Chennai: work orders, technician scheduling and dispatch, service reports, assets and maintenance plans.
+- [Zoho Sign implementation](https://zensys.in/service/zoho-sign/): Zoho Sign setup by Zensys, an authorized Zoho partner in Chennai: digital signatures for quotes, contracts and HR documents, templates, Aadhaar eSign and integrations.
 - [Zoho partner services](https://zensys.in/services/zoho-authorized-partner-in-chennai/): Zensys is an authorized Zoho partner in Chennai for Bigin, Zoho CRM, Books, Analytics, Creator, Flow, FSM and Sign: setup, migration, integration, training and ongoing support.
 - [On-premises payroll software](https://zensys.in/service/payroll-software-on-premises/): On-premises payroll software with biometric time office, leave, employee self-service and PF, ESI, PT, TDS compliance. 200+ installations since 2008. Chennai, Tamil Nadu.
 - [Cloud payroll and HRMS software](https://zensys.in/service/cloud-based-software/): Cloud payroll and HRMS software: mobile attendance, leave, appraisals, onboarding, full and final settlement and statutory compliance, accessible from anywhere.
