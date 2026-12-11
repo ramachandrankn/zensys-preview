@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 14 218 172" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Phone crop of hero-crm.svg (generated: keep in step with it). Zensys hero door, CRM: a Bigin pipeline board (New, Qualified, Won) with a sample deal moving into Won,
+       spreadsheet rows flowing in from the left (migration) and a follow-up reminder. Objects only, sample values. -->
+  <path d="M286 52c30 34 28 98-10 128s-110 28-162 12S10 150 18 98 74 14 136 10s120 8 150 42z" fill="#EEEDF9"/>
+
+  <!-- spreadsheet migrating in -->
+  <g stroke="#2E2870" stroke-width="2.5">
+    <rect x="10" y="70" width="54" height="66" rx="6" fill="#fff"/>
+    <path d="M10 88h54M10 104h54M10 120h54M30 70v66"/>
+  </g>
+  <rect x="14" y="74" width="12" height="10" rx="2" fill="#DCD9F1"/>
+  <path d="M70 103c8-2 14-2 20 0" stroke="#453E8F" stroke-width="2.5" stroke-dasharray="3 6"/>
+  <path d="M87 97l7 6-7 6" stroke="#453E8F" stroke-width="2.5"/>
+
+  <!-- pipeline board -->
+  <rect x="100" y="18" width="210" height="164" rx="10" fill="#fff" stroke="#2E2870" stroke-width="3"/>
+  <path d="M100 42h210" stroke="#2E2870" stroke-width="2.5"/>
+  <circle cx="112" cy="30" r="3.5" fill="#D53029"/><circle cx="123" cy="30" r="3.5" fill="#DCD9F1"/><circle cx="134" cy="30" r="3.5" fill="#DCD9F1"/>
+  <text x="300" y="34" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#8B86BD" text-anchor="end">Sales pipeline</text>
+  <path d="M168 42v140M238 42v140" stroke="#E9E7F7" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2E2870" text-anchor="middle">
+    <text x="134" y="60">New</text>
+    <text x="203" y="60">Qualified</text>
+    <text x="274" y="60">Won</text>
+  </g>
+  <!-- deal cards -->
+  <g stroke="#2E2870" stroke-width="2">
+    <rect x="110" y="68" width="48" height="28" rx="4" fill="#fff"/>
+    <rect x="110" y="102" width="48" height="28" rx="4" fill="#fff"/>
+    <rect x="110" y="136" width="48" height="28" rx="4" fill="#fff"/>
+    <rect x="178" y="68" width="50" height="28" rx="4" fill="#fff"/>
+    <rect x="178" y="102" width="50" height="28" rx="4" fill="#E9E7F7" stroke-dasharray="3 4"/>
+  </g>
+  <g fill="#DCD9F1">
+    <rect x="115" y="75" width="30" height="5" rx="2.5"/><rect x="115" y="84" width="20" height="5" rx="2.5"/>
+    <rect x="115" y="109" width="32" height="5" rx="2.5"/><rect x="115" y="118" width="18" height="5" rx="2.5"/>
+    <rect x="115" y="143" width="26" height="5" rx="2.5"/><rect x="115" y="152" width="22" height="5" rx="2.5"/>
+    <rect x="183" y="75" width="32" height="5" rx="2.5"/><rect x="183" y="84" width="22" height="5" rx="2.5"/>
+  </g>
+  <!-- the won deal: sample amount and a WON tag -->
+  <rect x="246" y="68" width="56" height="62" rx="5" fill="#fff" stroke="#D53029" stroke-width="2.5"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="274" y="88" font-size="11" fill="#2E2870" text-anchor="middle">Order</text>
+    <text x="274" y="104" font-size="13" fill="#D53029" text-anchor="middle">₹2.4L</text>
+  </g>
+  <rect x="256" y="111" width="36" height="13" rx="6.5" fill="#1E7A57"/>
+  <text x="274" y="121" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#fff" text-anchor="middle">WON</text>
+  <!-- the deal moving from Qualified to Won -->
+  <path d="M230 116c4-2 8-2 11 0" stroke="#D53029" stroke-width="2.5"/>
+  <path d="M237 111l6 5-6 5" stroke="#D53029" stroke-width="2.5"/>
+
+  <!-- follow-up reminder -->
+  <rect x="246" y="140" width="56" height="30" rx="5" fill="#FBEAEA" stroke="#2E2870" stroke-width="2"/>
+  <g stroke="#D53029" stroke-width="2"><path d="M254 160v-5a5 5 0 0 1 10 0v5l1.5 1.5h-13z"/><path d="M257.5 164.5h3"/></g>
+  <text x="270" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#2E2870">Call</text>
+</svg>

@@ -229,6 +229,59 @@ p{margin:0 0 1em}
   .hero-cards li:nth-child(1),.hero-cards li:nth-child(5){display:none}
 }
 
+/* doors style: flat Night Indigo, router headline on the left, buttons and proof on the right,
+   then three white line-art product doors (CRM, payroll, SMS), all within the first screen */
+.hero.hero-doors{padding:calc(84px + clamp(28px,5vh,64px)) 0 clamp(32px,5.5vh,64px);background:var(--brand-deep)}
+.hero-doors .wrap{text-align:left}
+.hero-doors .hero-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);grid-template-areas:"h1 lede" "h1 btns" "h1 proof";column-gap:clamp(32px,5vw,72px);align-items:end}
+.hero-doors h1{grid-area:h1;align-self:center;margin:0;max-width:13.5em;font-size:clamp(2rem,min(3.6vw,6.4vh),3.25rem);line-height:1.06}
+.hero-doors h1 em{display:inline-block;margin-top:.12em}
+.hero-doors .lede{grid-area:lede;max-width:30em;margin:0;font-size:1.1rem;color:rgba(255,255,255,.8)}
+/* the demo button on its own line; call and WhatsApp side by side beneath it */
+.hero-doors .btn-row{grid-area:btns;display:grid;grid-template-columns:auto auto;justify-content:start;align-items:center;gap:14px 24px;margin-top:clamp(16px,2.6vh,24px)}
+.hero-doors .btn-row .btn-primary{grid-column:1 / -1;justify-self:start}
+.hero-doors .btn-row .btn{min-height:48px}
+.hero-doors .call-link{min-height:44px}
+.hero-doors .call-link strong{white-space:nowrap}
+.hero-doors .call-link svg{width:36px;height:36px}
+.hero-proof{grid-area:proof;display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:clamp(14px,2.2vh,20px) 0 0;padding:clamp(12px,2vh,16px) 0 0;border-top:1px solid rgba(255,255,255,.14);font-size:.86rem;color:rgba(255,255,255,.7)}
+/* every item carries its own dot, so a wrapped line never starts with a stray separator */
+.hero-proof li{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.hero-proof li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:#FF8A82}
+/* focus stays visible on the dark hero */
+.hero :focus-visible{outline-color:#fff}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);list-style:none;margin:clamp(28px,5vh,52px) 0 0;padding:0}
+.doors li{margin:0}
+.door{display:flex;flex-direction:column;height:100%;padding:12px 12px 18px;background:#fff;border-radius:var(--radius-m);color:var(--ink);text-decoration:none;transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s cubic-bezier(.22,1,.36,1)}
+.door picture{display:block}
+.door-art{width:100%;height:clamp(108px,22vh,210px);object-fit:contain;border-radius:8px;background:#F7F7FC}
+.door-label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 8px 0;font-size:1.15rem;font-weight:700;line-height:1.2;letter-spacing:-.01em;color:var(--ink)}
+.door-label svg{flex:none;color:var(--red);transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.door-pain{margin:6px 8px 0;font-size:.95rem;line-height:1.45;color:var(--muted);text-wrap:pretty}
+.door:hover{color:var(--ink);transform:translateY(-4px);box-shadow:0 24px 44px -20px rgba(10,8,40,.7)}
+.door:hover .door-label svg{transform:translateX(4px)}
+.door:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:var(--radius-m)}
+@media (max-width:960px){
+  .hero-doors .hero-copy{grid-template-columns:1fr;grid-template-areas:"h1" "lede" "btns" "proof"}
+  .hero-doors h1{max-width:15em;margin-bottom:clamp(12px,2vh,18px)}
+}
+@media (max-width:700px){
+  .hero.hero-doors{padding-top:calc(84px + 20px)}
+  .hero-doors h1{font-size:clamp(1.75rem,7.4vw,2.1rem)}
+  .hero-doors .lede{font-size:1rem}
+  .hero-doors .btn-row{grid-template-columns:auto;gap:8px}
+  /* one fact per line on phones, so a wrap never strands the last item */
+  .hero-proof{flex-direction:column;gap:4px;font-size:.85rem}
+  .doors{grid-template-columns:1fr;gap:10px;margin-top:24px}
+  /* compact rows: art on the left, label and pain on the right */
+  .door{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;align-items:center;padding:10px 14px 10px 10px}
+  .door picture{grid-row:1 / 3}
+  .door-art{width:96px;height:78px}
+  .door-label{margin:0;font-size:1.02rem;align-self:end}
+  .door-pain{margin:2px 0 0;font-size:.88rem;line-height:1.35;align-self:start}
+}
+@media (prefers-reduced-motion:reduce){.door,.door-label svg{transition:none}.door:hover{transform:none}.door:hover .door-label svg{transform:none}}
+
 /* numbers strip under the hero */
 .stats{padding:clamp(32px,4vw,48px) 0;border-bottom:1px solid var(--line)}
 .stats dl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:0 auto}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 8 220 188" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Phone crop of hero-payroll.svg (generated: keep in step with it). Zensys hero door, payroll: a SAMPLE payslip with earnings, statutory deductions (PF, ESI, PT, TDS) ticked as
+       calculated, and net pay; a biometric punch reader feeding attendance in; a calendar with payday marked.
+       Objects only. Figures are illustrative sample values, not a real employee. -->
+  <path d="M292 56c28 36 24 96-14 124s-112 26-164 10S10 146 20 94 80 12 142 10s122 10 150 46z" fill="#EEEDF9"/>
+
+  <!-- biometric reader -->
+  <g stroke="#2E2870" stroke-width="2.5">
+    <rect x="14" y="62" width="50" height="74" rx="8" fill="#fff"/>
+    <rect x="22" y="70" width="34" height="18" rx="3" fill="#E9E7F7"/>
+    <circle cx="39" cy="112" r="13" fill="#fff"/>
+  </g>
+  <g stroke="#453E8F" stroke-width="2">
+    <path d="M33 112a6 6 0 0 1 12 0v4"/><path d="M29 113a10 10 0 0 1 20-2"/><path d="M39 110v8"/>
+  </g>
+  <path d="M70 100c8-2 14-2 20 0" stroke="#453E8F" stroke-width="2.5" stroke-dasharray="3 6"/>
+  <path d="M87 94l7 6-7 6" stroke="#453E8F" stroke-width="2.5"/>
+
+  <!-- payslip -->
+  <path d="M100 12h142l14 14v166H100z" fill="#fff" stroke="#2E2870" stroke-width="3"/>
+  <path d="M242 12v14h14" stroke="#2E2870" stroke-width="2.5"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="110" y="36" font-size="13" fill="#2E2870" letter-spacing=".4">PAYSLIP</text>
+    <text x="234" y="35" font-size="11" fill="#8B86BD" text-anchor="end">SAMPLE</text>
+  </g>
+  <path d="M110 44h134" stroke="#E9E7F7" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2E2870">
+    <text x="110" y="60">Basic</text><text x="244" y="60" text-anchor="end">12,000</text>
+    <text x="110" y="75">HRA</text><text x="244" y="75" text-anchor="end">4,800</text>
+  </g>
+  <path d="M110 83h134" stroke="#E9E7F7" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">
+    <g fill="#2E2870"><text x="124" y="99">PF</text><text x="124" y="114">ESI</text><text x="124" y="129">PT</text><text x="124" y="144">TDS</text></g>
+    <g fill="#B3241E" text-anchor="end"><text x="244" y="99">−1,440</text><text x="244" y="114">−126</text><text x="244" y="129">−200</text><text x="244" y="144">0</text></g>
+  </g>
+  <!-- ticks: statutory lines worked out automatically -->
+  <g fill="#1E7A57"><circle cx="114" cy="95" r="4.5"/><circle cx="114" cy="110" r="4.5"/><circle cx="114" cy="125" r="4.5"/><circle cx="114" cy="140" r="4.5"/></g>
+  <g stroke="#fff" stroke-width="1.5"><path d="M111.8 95l1.8 1.8 2.7-3.2M111.8 110l1.8 1.8 2.7-3.2M111.8 125l1.8 1.8 2.7-3.2M111.8 140l1.8 1.8 2.7-3.2"/></g>
+  <!-- net pay -->
+  <rect x="106" y="156" width="144" height="28" rx="6" fill="#453E8F"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#fff">
+    <text x="115" y="174">Net pay</text><text x="242" y="174" text-anchor="end">₹15,034</text>
+  </g>
+
+  <!-- calendar with payday -->
+  <g stroke="#2E2870" stroke-width="2.5">
+    <rect x="264" y="60" width="48" height="48" rx="7" fill="#fff"/>
+    <path d="M264 74h48M275 54v10M301 54v10"/>
+  </g>
+  <g fill="#E9E7F7"><rect x="269" y="80" width="9" height="8" rx="2"/><rect x="283" y="80" width="9" height="8" rx="2"/><rect x="297" y="80" width="9" height="8" rx="2"/><rect x="269" y="93" width="9" height="8" rx="2"/><rect x="283" y="93" width="9" height="8" rx="2"/></g>
+  <rect x="297" y="93" width="9" height="8" rx="2" fill="#D53029"/>
+  <!-- rupee coin -->
+  <circle cx="288" cy="140" r="16" fill="#D53029" stroke="#2E2870" stroke-width="2.5"/>
+  <path d="M282 133h12M282 138h12M285 133c6 0 6 7 0 7h-2l8 8" stroke="#fff" stroke-width="2"/>
+</svg>
