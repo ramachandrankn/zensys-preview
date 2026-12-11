@@ -163,9 +163,11 @@ p{margin:0 0 1em}
   .cloud li:nth-child(6){right:3%;top:36%;animation-delay:-5s}
   .cloud li:nth-child(7){right:7%;top:58%;animation-delay:-1.5s}
   .cloud li:nth-child(8){right:2%;top:79%;animation-delay:-3.5s}
+  .cloud li:nth-child(9){left:20%;top:91%;animation-delay:-2.5s}
+  .cloud li:nth-child(10){right:20%;top:91%;animation-delay:-4.5s}
   /* depth: a few badges sit back, smaller and fainter */
-  .cloud li:nth-child(2) a,.cloud li:nth-child(5) a,.cloud li:nth-child(7) a{opacity:.75;transform:scale(.92)}
-  .cloud li:nth-child(3) a,.cloud li:nth-child(8) a{opacity:.55;transform:scale(.85)}
+  .cloud li:nth-child(3) a,.cloud li:nth-child(4) a,.cloud li:nth-child(7) a{opacity:.75;transform:scale(.92)}
+  .cloud li:nth-child(5) a,.cloud li:nth-child(8) a{opacity:.55;transform:scale(.85)}
 }
 @keyframes cloud-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @media (prefers-reduced-motion:reduce){.cloud li{animation:none}}

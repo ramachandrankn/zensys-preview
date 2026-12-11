@@ -48,16 +48,51 @@ A: Requirement discussion, a live demo, setup and customisation of modules, fiel
 ## Authorized Zoho partner in Chennai
 URL: https://zensys.in/services/zoho-authorized-partner-in-chennai/
 
-Zensys is an authorized Zoho partner in Chennai. We implement Bigin by Zoho CRM and connect it with payroll and SMS, with migration, training and ongoing support.
+Zensys is an authorized Zoho partner in Chennai for Bigin, Zoho CRM, Books, Analytics, Creator, Flow, FSM and Sign: setup, migration, integration, training and ongoing support.
 
-**Zensys is an authorized Zoho partner based in Guindy, Chennai.** We implement and customise **Bigin by Zoho CRM**, migrate your data, train your team and provide ongoing support. Because Zensys also provides payroll software and SMS services, businesses can work with one partner for sales, payroll and customer communication instead of several vendors.
+**Zensys is an authorized Zoho partner based in Guindy, Chennai.** We implement and customise **Bigin by Zoho CRM, Zoho CRM, Zoho Books, Zoho Analytics, Zoho Creator, Zoho Flow, Zoho FSM and Zoho Sign**, connect them to each other and to your other systems, migrate your data, train your team and provide ongoing support. Because Zensys also provides payroll software and SMS services, businesses can work with one partner for sales, payroll and customer communication instead of several vendors.
 
-- CRM implementation expertise: Bigin set up correctly from the start, with modules, fields and pipelines configured for your process.
+- Implementation across Zoho apps: Bigin or Zoho CRM, Books, FSM and the rest set up correctly from the start, with modules, fields and workflows configured for your process.
+- Apps that work together: Zoho apps connected to each other and to your existing systems, so data is entered once and flows where it is needed.
 - Business-specific customisation: Every setup is configured around your actual workflow, not a generic template.
 - Data migration: Records moved from spreadsheets, legacy systems or another CRM without disrupting operations.
 - Training and onboarding: Hands-on training so your team uses the system confidently from day one.
 - One partner, several systems: CRM, payroll and SMS from one team, with a single point of contact for support.
 - Licences through Zensys: Buy and renew Zoho licences through your partner.
+
+## Zoho products we work with
+
+### Bigin by Zoho CRM {#bigin}
+
+A simple, pipeline-based CRM for small businesses. See the [Bigin by Zoho CRM page](/service/bigin-by-zoho-crm/) for what we set up.
+
+### Zoho CRM {#zoho-crm}
+
+Zoho's full CRM for growing sales teams: leads, deals, forecasting, territories and sales automation, customised to how your team sells.
+
+### Zoho Books {#zoho-books}
+
+Online accounting with GST-ready invoicing, expenses, bank reconciliation and financial reports, linked to your CRM so quotes and invoices stay in step.
+
+### Zoho Analytics {#zoho-analytics}
+
+Reports and dashboards that pull together data from your Zoho apps and other sources, so you can see sales, finance and operations in one place.
+
+### Zoho Creator {#zoho-creator}
+
+A low-code platform for building custom business apps, for processes that off-the-shelf software doesn't cover.
+
+### Zoho Flow {#zoho-flow}
+
+Integrations and automated workflows between Zoho apps and other software, so data moves between systems without copying it by hand.
+
+### Zoho FSM {#zoho-fsm}
+
+Field service management: work orders, technician scheduling and dispatch, and service reports from the field.
+
+### Zoho Sign {#zoho-sign}
+
+Digital signatures for quotes, contracts and HR documents, with a record of who signed what and when.
 
 ## How implementation works
 
@@ -71,13 +106,16 @@ The same process applies whichever solution, or combination of solutions, you ch
 6. **Go live** and start working from the new system.
 7. **Ongoing support** for questions and adjustments.
 
-See what Bigin can do on the [Bigin by Zoho CRM page](/service/bigin-by-zoho-crm/), or [book a free consultation](/contact-us/).
+Tell us which Zoho apps you're considering, or [book a free consultation](/contact-us/) and we'll suggest the right mix.
 
 Q: What does Zensys do as an authorized Zoho partner?
-A: Zensys implements, customises and supports Bigin by Zoho CRM, including data migration and user training, and can supply Zoho licences.
+A: Zensys implements, customises and supports Zoho apps, including data migration, integration and user training, and can supply Zoho licences.
+
+Q: Which Zoho products does Zensys work with?
+A: Bigin by Zoho CRM, Zoho CRM, Zoho Books, Zoho Analytics, Zoho Creator, Zoho Flow, Zoho FSM and Zoho Sign.
 
 Q: Can Zensys set up CRM, payroll and SMS together?
-A: Yes. Many businesses combine Bigin CRM with Zensys payroll software and SMS, and we set them up to work together.
+A: Yes. Many businesses combine Bigin or Zoho CRM with Zensys payroll software and SMS, and we set them up to work together.
 
 Q: Which businesses do you work with?
 A: Startups, SMEs and established companies across manufacturing, retail, healthcare, education, finance, logistics, IT and professional services.
