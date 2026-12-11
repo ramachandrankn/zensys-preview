@@ -1,6 +1,6 @@
 # Zensys
 
-> Zensys is a Chennai-based software company, founded in 2008, that implements Bigin by Zoho CRM, payroll software (on-premises and cloud) and bulk SMS platforms for businesses across India. It is an authorized Zoho partner and has completed 200+ payroll installations, with a particular focus on the automobile and manufacturing sector.
+> Zensys is a Chennai-based software company, founded in 2008, that implements Bigin, Zoho CRM and other Zoho apps, payroll software (on-premises and cloud) and bulk SMS platforms for businesses across India. It is an authorized Zoho partner and has completed 200+ payroll installations, with a particular focus on the automobile and manufacturing sector.
 
 - Phone / WhatsApp: +91 97909 24330
 - Email: info@zensys.in
