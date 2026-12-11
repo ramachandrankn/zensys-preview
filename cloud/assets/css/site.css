@@ -431,6 +431,7 @@ p{margin:0 0 1em}
 .crumbs a{color:var(--muted)}
 .page-head h1{max-width:18em;font-size:clamp(2rem,4vw,3rem)}
 .page-head .lede{margin-top:12px}
+.product-logo{display:block;height:40px;width:auto;margin:4px 0 14px}  /* official Zoho product logo on its service page; never recolour */
 .page-head.has-media .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
 .page-media{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius-m);box-shadow:0 12px 32px rgba(44,55,63,.12)}
 @media (max-width:860px){.page-head.has-media .wrap{grid-template-columns:1fr}}
