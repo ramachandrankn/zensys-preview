@@ -85,46 +85,47 @@
     if (sel) sel.value = a.getAttribute('data-interest');
   });
 
-  // Homepage "Why" cards: scenes play once as each card scrolls in; the sector card runs
-  // through its sectors once, then stays under the visitor's control
-  var why = document.querySelector('.why-grid');
+  // Homepage "Why": one reason open at a time and the photo follows it. Once in view it walks
+  // through the reasons once; pointing at, focusing or clicking the list hands over control.
+  var why = document.querySelector('.why');
   if (why) {
-    var tabs = [].slice.call(why.querySelectorAll('.sector-tabs button'));
-    var setup = why.querySelector('.sector-setup');
-    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var tour;
-    var pick = function (b) {
-      tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      setup.querySelectorAll('dd').forEach(function (dd, i) {
-        dd.textContent = b.getAttribute('data-' + dd.dataset.k);
-        if (!still && dd.animate) dd.animate(
-          [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
-          { duration: 420, delay: i * 70, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' });
+    var items = [].slice.call(why.querySelectorAll('.why-item'));
+    var photos = [].slice.call(why.querySelectorAll('.why-photo img'));
+    var current = 0, tour;
+    var show = function (n) {
+      items.forEach(function (it, i) {
+        it.classList.toggle('on', i === n);
+        it.querySelector('button').setAttribute('aria-expanded', i === n ? 'true' : 'false');
       });
+      if (n === current) return;
+      photos.forEach(function (im, i) { im.className = i === n ? 'on' : i === current ? 'was' : ''; });
+      why.classList.add('moved');
+      current = n;
     };
-    var stopTour = function () { clearInterval(tour); tour = null; };
-    tabs.forEach(function (b) {
-      b.addEventListener('click', function () { stopTour(); setup.setAttribute('aria-live', 'polite'); pick(b); });
+    var stopTour = function () { clearInterval(tour); why.classList.remove('touring'); };
+    why.classList.add('why-live');
+    show(0);
+    items.forEach(function (it, i) {
+      it.querySelector('button').addEventListener('click', function () { stopTour(); show(i); });
     });
-    if (!still && 'IntersectionObserver' in window) {
-      why.classList.add('why-anim');
+    if ('IntersectionObserver' in window) {
       var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (!en.isIntersecting) return;
-          io.unobserve(en.target);
-          en.target.classList.add('in');
-          if (en.target.classList.contains('why-sectors')) {
-            var n = 0;
-            tour = setInterval(function () {
-              n += 1; pick(tabs[n % tabs.length]);
-              if (n >= tabs.length) stopTour();
-            }, 1800);
-            en.target.addEventListener('pointerenter', stopTour, { once: true });
-            en.target.addEventListener('focusin', stopTour, { once: true });
-          }
-        });
-      }, { threshold: 0.3 });
-      why.querySelectorAll('.why-card').forEach(function (c) { io.observe(c); });
+        if (!entries[0].isIntersecting) return;
+        io.disconnect();
+        photos.forEach(function (im) { im.loading = 'eager'; });  // ready before their turn
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var steps = 0;
+        why.classList.add('touring');
+        tour = setInterval(function () {
+          steps += 1;
+          show(steps % items.length);
+          if (steps >= items.length) stopTour();
+        }, 5000);
+        var list = why.querySelector('.why-list');
+        list.addEventListener('pointerenter', stopTour, { once: true });
+        list.addEventListener('focusin', stopTour, { once: true });
+      }, { threshold: 0.4 });
+      io.observe(why.querySelector('.why-photo'));
     }
   }
 
