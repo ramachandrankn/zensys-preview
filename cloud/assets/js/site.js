@@ -85,6 +85,49 @@
     if (sel) sel.value = a.getAttribute('data-interest');
   });
 
+  // Homepage "Why" cards: scenes play once as each card scrolls in; the sector card runs
+  // through its sectors once, then stays under the visitor's control
+  var why = document.querySelector('.why-grid');
+  if (why) {
+    var tabs = [].slice.call(why.querySelectorAll('.sector-tabs button'));
+    var setup = why.querySelector('.sector-setup');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var tour;
+    var pick = function (b) {
+      tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      setup.querySelectorAll('dd').forEach(function (dd, i) {
+        dd.textContent = b.getAttribute('data-' + dd.dataset.k);
+        if (!still && dd.animate) dd.animate(
+          [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
+          { duration: 420, delay: i * 70, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' });
+      });
+    };
+    var stopTour = function () { clearInterval(tour); tour = null; };
+    tabs.forEach(function (b) {
+      b.addEventListener('click', function () { stopTour(); setup.setAttribute('aria-live', 'polite'); pick(b); });
+    });
+    if (!still && 'IntersectionObserver' in window) {
+      why.classList.add('why-anim');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          io.unobserve(en.target);
+          en.target.classList.add('in');
+          if (en.target.classList.contains('why-sectors')) {
+            var n = 0;
+            tour = setInterval(function () {
+              n += 1; pick(tabs[n % tabs.length]);
+              if (n >= tabs.length) stopTour();
+            }, 1800);
+            en.target.addEventListener('pointerenter', stopTour, { once: true });
+            en.target.addEventListener('focusin', stopTour, { once: true });
+          }
+        });
+      }, { threshold: 0.3 });
+      why.querySelectorAll('.why-card').forEach(function (c) { io.observe(c); });
+    }
+  }
+
   // Blog filter
   var filter = document.querySelector('.filter');
   if (filter) {
