@@ -129,17 +129,34 @@
     }
   }
 
-  // "From first call to go-live": play the steps once when they scroll into view (see .steps.wait/.run in site.css)
+  // "From first call to go-live": light the steps one by one (classes explained above .steps in site.css).
+  // Wide screens: a timed sequence once the row is in view. Narrow screens: each step as it is scrolled to.
   var stepList = document.querySelector('.steps');
   if (stepList && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var stepItems = [].slice.call(stepList.children), STEP_MS = 2400, lit = 0;
+    var light = function (li) {
+      if (li.classList.contains('on')) return;
+      stepItems.forEach(function (x) { x.classList.toggle('now', x === li); });
+      li.classList.add('on');
+      lit += 1;
+      if (lit < stepItems.length) return;
+      stepList.classList.remove('wait');
+      setTimeout(function () {
+        stepItems.forEach(function (x) { x.classList.remove('on', 'now'); });
+        stepList.classList.add('done');
+      }, 4200);
+    };
+    var narrow = window.matchMedia('(max-width: 1000px)').matches;
     stepList.classList.add('wait');
     var stepIo = new IntersectionObserver(function (entries) {
-      if (!entries[0].isIntersecting) return;
-      stepIo.disconnect();
-      stepList.classList.remove('wait');
-      stepList.classList.add('run');
-    }, { threshold: 0.45 });
-    stepIo.observe(stepList);
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        stepIo.unobserve(e.target);
+        if (narrow) { light(e.target); return; }
+        stepItems.forEach(function (li, i) { setTimeout(function () { light(li); }, i * STEP_MS); });
+      });
+    }, narrow ? { threshold: 0.6, rootMargin: '0px 0px -12% 0px' } : { threshold: 0.5 });
+    (narrow ? stepItems : [stepList]).forEach(function (el) { stepIo.observe(el); });
   }
 
   // Blog filter

@@ -420,45 +420,57 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion:reduce){.why-live .why-panel,.why-live .on .why-panel{transition:none}.why-live.moved .why-photo img.on{animation:none}}
 
 /* process (a real sequence) */
-.steps{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
-.steps li{counter-increment:s;padding:0 20px 0 0;position:relative}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;margin-bottom:14px;position:relative;z-index:1}
-.steps li::after{content:"";position:absolute;top:17px;left:36px;right:0;height:2px;background:linear-gradient(var(--brand),var(--brand)) 0 0/100% 100% no-repeat var(--line)}
-.steps li:last-child::after{display:none}
+/* numbers on a line, each above a white card with a small drawing (_step_art.html).
+   site.js lights the steps one by one when they scroll into view: .wait on the list while steps are still to come,
+   .on on each step already lit, .now on the one being shown, .done at the end (hovering a card then replays its drawing).
+   Without JS or with reduced motion the finished state shows. */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;display:flex;flex-direction:column}
+.steps li::before{content:counter(s);display:grid;place-items:center;flex:none;width:40px;height:40px;margin:0 auto 20px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;position:relative;z-index:1;transition:background-color .4s,color .4s,box-shadow .4s}
 .steps li:last-child::before{background:var(--red)}
-.steps h3{font-size:1.05rem;margin-bottom:4px}
-.steps p{font-size:.95rem;color:var(--muted)}
-@media (max-width:900px){
-  .steps{grid-template-columns:1fr;gap:20px}
+.step-line{position:absolute;top:19px;left:calc(50% + 20px);width:calc(100% - 24px);height:2px;background:var(--line)}
+.step-line::before{content:"";position:absolute;inset:0;background:var(--brand);transform-origin:0 0}
+.step-line::after{content:"";position:absolute;top:-5px;left:100%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(213,48,41,.16);opacity:0}
+.step-card{flex:1;padding:24px 18px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius-m);text-align:center;transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.3,1),box-shadow .5s,border-color .5s}
+.step-art{display:block;width:96px;height:64px;margin:0 auto 18px;overflow:visible}
+.step-art .pop,.step-art .knob,.step-art .packet{transform-box:fill-box;transform-origin:center}
+.step-art .packet{opacity:0}
+.steps h3{font-size:1.1rem;margin-bottom:6px}
+.steps p{font-size:.95rem;line-height:1.5;color:var(--muted);margin:0}
+.steps.wait li:not(.on)::before{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 2px var(--line)}
+.steps.wait li:not(.on) .step-card{opacity:.4;transform:translateY(18px)}
+.steps.wait li:not(.on) .step-art{opacity:0}
+.steps.wait li:not(.on) .step-line::before{transform:scale(0,1)}
+.steps li.now .step-card{border-color:rgba(69,62,143,.45);box-shadow:0 18px 40px rgba(44,40,100,.16);transform:translateY(-6px)}
+.steps li.on::before{animation:step-ring 1.2s ease-out}
+.steps li.on .step-line::before{animation:step-fill 1.2s cubic-bezier(.6,0,.4,1) 1.1s backwards}
+.steps li.on .step-line::after{animation:step-dot 1.2s cubic-bezier(.6,0,.4,1) 1.1s}
+:is(.steps li.on,.steps.done li:hover) .draw{stroke-dasharray:1;animation:art-draw .9s ease-in-out var(--t,0s) backwards}
+:is(.steps li.on,.steps.done li:hover) .pop{animation:art-pop .55s cubic-bezier(.3,1.5,.5,1) var(--t,0s) backwards}
+:is(.steps li.on,.steps.done li:hover) .beat{animation:art-pop .55s cubic-bezier(.3,1.5,.5,1) var(--t,0s) backwards,art-beat .9s ease-in-out 2s 2}
+:is(.steps li.on,.steps.done li:hover) .knob{animation:art-knob .8s cubic-bezier(.4,0,.2,1) var(--t,0s) backwards}
+:is(.steps li.on,.steps.done li:hover) .packet{animation:art-packet .9s ease-in-out var(--t,0s)}
+@keyframes step-ring{0%{box-shadow:0 0 0 0 rgba(69,62,143,.4)}100%{box-shadow:0 0 0 18px rgba(69,62,143,0)}}
+@keyframes step-fill{from{transform:scale(0,1)}to{transform:none}}
+@keyframes step-dot{0%{left:0;opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+@keyframes art-draw{0%{stroke-dashoffset:1;opacity:0;fill-opacity:0}8%{opacity:1}60%{fill-opacity:0}100%{stroke-dashoffset:0;fill-opacity:1}}
+@keyframes art-pop{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes art-beat{0%,100%{transform:scale(1)}40%{transform:scale(1.18)}}
+@keyframes art-knob{from{transform:translateX(var(--x))}to{transform:none}}
+@keyframes art-packet{0%{opacity:0;transform:none}20%,75%{opacity:1}100%{opacity:0;transform:translateX(20px)}}
+/* tablets and phones: the line runs down the side and each step lights up as it is scrolled to */
+@media (max-width:1000px){
+  .steps{grid-template-columns:1fr}
   .steps li{padding-left:56px}
-  .steps li::before{position:absolute;left:0;top:0}
-  .steps li::after{top:36px;bottom:-20px;left:17px;right:auto;width:2px;height:auto}
-}
-/* steps animation: site.js adds .wait while the list is off screen, then .run once when it scrolls into view.
-   The line fills at --seg per step (with a red dot at its head on wide screens); each step lights up as the line arrives.
-   Without JS or with reduced motion the finished state above shows. */
-.steps.wait,.steps.run{--seg:.7s}
-.steps li:nth-child(2){--i:1}.steps li:nth-child(3){--i:2}.steps li:nth-child(4){--i:3}.steps li:nth-child(5){--i:4}
-.steps.wait li::before{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 2px var(--line)}
-.steps.wait li::after{background-size:0 100%}
-.steps.wait :is(h3,p){opacity:.25;transform:translateY(12px)}
-.steps.run li::before{animation:step-pop .6s cubic-bezier(.3,1.4,.5,1) calc(var(--i,0)*var(--seg)) backwards}
-.steps.run li::after{animation:step-line var(--seg) linear calc(var(--i,0)*var(--seg)) backwards}
-.steps.run :is(h3,p){animation:step-text .55s cubic-bezier(.2,.7,.3,1) calc(var(--i,0)*var(--seg)) backwards}
-.steps.run p{animation-delay:calc(var(--i,0)*var(--seg) + .1s)}
-.steps.run li:last-child::before{animation:step-pop .6s cubic-bezier(.3,1.4,.5,1) calc(4*var(--seg)) backwards,step-ring 1.1s ease-out calc(4*var(--seg) + .3s) 2}
-@keyframes step-pop{0%{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 2px var(--line);transform:scale(1)}45%{transform:scale(1.2)}100%{transform:scale(1)}}
-@keyframes step-ring{0%{box-shadow:0 0 0 0 rgba(213,48,41,.45)}100%{box-shadow:0 0 0 18px rgba(213,48,41,0)}}
-@keyframes step-line{from{background-size:0 100%}to{background-size:100% 100%}}
-@keyframes step-text{from{opacity:.25;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (min-width:901px){
-  .steps.run::after{content:"";position:absolute;top:12px;left:12px;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px rgba(213,48,41,.18);opacity:0;animation:step-dot calc(4*var(--seg)) linear}
-  @keyframes step-dot{0%{left:12px;opacity:1}97%{opacity:1}100%{left:calc(80% + 12px);opacity:0}}
-}
-@media (max-width:900px){
-  .steps.wait li::after{background-size:100% 0}
-  .steps.run li::after{animation-name:step-line-down}
-  @keyframes step-line-down{from{background-size:100% 0}to{background-size:100% 100%}}
+  .steps li::before{position:absolute;left:0;top:0;margin:0}
+  .step-line{top:40px;bottom:-16px;left:19px;width:2px;height:auto}
+  .step-line::after{display:none}
+  .steps.wait li:not(.on) .step-line::before{transform:scale(1,0)}
+  .steps li.on .step-line::before{animation-name:step-fill-down;animation-delay:.5s}
+  @keyframes step-fill-down{from{transform:scale(1,0)}to{transform:none}}
+  .step-card{display:flex;align-items:center;gap:16px;padding:18px;text-align:left}
+  .step-art{flex:none;width:72px;height:48px;margin:0}
+  .steps li.now .step-card{transform:none}
 }
 
 /* FAQ */
