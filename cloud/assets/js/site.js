@@ -129,6 +129,19 @@
     }
   }
 
+  // "From first call to go-live": play the steps once when they scroll into view (see .steps.wait/.run in site.css)
+  var stepList = document.querySelector('.steps');
+  if (stepList && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    stepList.classList.add('wait');
+    var stepIo = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      stepIo.disconnect();
+      stepList.classList.remove('wait');
+      stepList.classList.add('run');
+    }, { threshold: 0.45 });
+    stepIo.observe(stepList);
+  }
+
   // Blog filter
   var filter = document.querySelector('.filter');
   if (filter) {
