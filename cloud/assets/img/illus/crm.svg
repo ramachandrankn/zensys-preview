@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Zensys Bigin CRM: a salesperson closing a deal with a customer in front of CRM screens (sales chart,
-       follow-up calendar, contact card), with records migrating in from an old CRM database. -->
+  <!-- Zensys Zoho apps: two people shaking hands in front of a dashboard (Analytics), a visit calendar (FSM)
+       and a contact card (CRM), with a signed invoice (Books, Sign) flowing in. -->
   <!-- background blob and gears -->
   <path d="M352 82c40 46 34 136-16 178s-148 40-218 16S12 214 22 144 94 28 176 22s136 14 176 60z" fill="#EEEDF9"/>
   <g fill="#DCD9F1">
@@ -40,12 +40,11 @@
   <rect x="322" y="264" width="40" height="14" rx="7" fill="#1E7A57"/>
   <text x="342" y="274" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#fff">WON</text>
 
-  <!-- old CRM database migrating in -->
-  <g stroke="#2E2870" stroke-width="2.5">
-    <path d="M22 184v40c0 5 9 8 22 8s22-3 22-8v-40" fill="#fff"/>
-    <path d="M22 198c0 5 9 8 22 8s22-3 22-8M22 212c0 5 9 8 22 8s22-3 22-8"/>
-    <ellipse cx="44" cy="184" rx="22" ry="8" fill="#E9E7F7"/>
-  </g>
+  <!-- signed invoice (Books, Sign) flowing into the dashboard (Flow) -->
+  <rect x="16" y="178" width="56" height="72" rx="7" fill="#fff" stroke="#2E2870" stroke-width="2.5"/>
+  <g fill="#DCD9F1"><rect x="25" y="188" width="24" height="6" rx="3"/><rect x="25" y="201" width="38" height="5" rx="2.5"/><rect x="25" y="211" width="38" height="5" rx="2.5"/></g>
+  <circle cx="59" cy="191" r="4.5" fill="#D53029"/>
+  <path d="M26 237c4-10 8-10 7-3s5 3 8-2 4 4 8 2 6-1 12-1" stroke="#453E8F" stroke-width="2.5"/>
   <path d="M50 172c4-26 16-40 34-46" stroke="#453E8F" stroke-width="2.5" stroke-dasharray="3 7"/>
   <path d="M76 120l10 6-10 6" stroke="#453E8F" stroke-width="3"/>
 

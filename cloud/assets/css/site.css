@@ -329,6 +329,17 @@ p{margin:0 0 1em}
 .pains li{color:var(--muted)}
 .pains li::before{background-color:rgba(213,48,41,.12);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 2l6 6M8 2L2 8' stroke='%23D53029' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E")}
 .fixes li::before,.mig-points li::before{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 5.2l2 2 4-4.4' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.fixes li a{display:block;font-weight:700;color:var(--ink);text-decoration:none}
+.fixes li a:hover{color:var(--brand);text-decoration:underline}
+/* paired lists: each problem sits level with the app that fixes it */
+@media (min-width:601px){
+  .path-cols.paired{row-gap:0;grid-template-rows:auto repeat(var(--rows),auto)}
+  .path-cols.paired>div{display:grid;grid-row:1/-1;grid-template-rows:subgrid}
+  .path-cols.paired ul{grid-row:2/-1;grid-template-rows:subgrid;row-gap:0}
+  .path-cols.paired li{padding-top:10px;padding-bottom:10px}
+  .path-cols.paired li::before{top:11px}
+  .path-cols.paired li+li{border-top:1px solid var(--line)}
+}
 .path-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
 .path-link{font-weight:600;text-decoration:none}
 /* Zoho apps grid after the CRM path: official logos on white cards */
