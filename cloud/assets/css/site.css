@@ -90,7 +90,7 @@ p{margin:0 0 1em}
   .nav>ul>li>a::after,.nav .has-sub>a::before{display:none}
   .nav .nav-cta>a{margin:8px 0 0;text-align:center}
 }
-@media (max-width:480px){
+@media (max-width:559px){
   .site-header .wrap{gap:10px;padding:0 8px 0 12px}
   .brand{gap:6px;font-size:1.15rem;letter-spacing:.04em}
   .brand img{width:38px}
@@ -106,6 +106,14 @@ p{margin:0 0 1em}
   .partner-badge{padding-left:8px}
   .partner-badge img{height:32px}
   .menu-btn{padding:6px 10px}
+}
+@media (max-width:350px){
+  .site-header .wrap{gap:6px}
+  .brand{gap:4px;font-size:.92rem}
+  .brand img{width:28px}
+  .partner-badge{margin-left:-2px;padding-left:6px}
+  .partner-badge img{height:27px}
+  .menu-btn{padding:5px 9px;font-size:.88rem}
 }
 
 /* ---------- buttons ---------- */
