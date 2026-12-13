@@ -78,7 +78,7 @@ p{margin:0 0 1em}
 .nav .sub{display:none;position:absolute;top:100%;left:0;min-width:220px;list-style:none;margin:0;padding:6px;background:#fff;border:1px solid var(--line);border-radius:var(--radius-m);box-shadow:0 12px 32px rgba(44,55,63,.12)}
 .nav .has-sub:hover .sub,.nav .has-sub:focus-within .sub{display:block}
 .menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
-@media (max-width:960px){
+@media (max-width:1080px){
   .site-header{border-radius:20px}
   .site-header .wrap{padding:0 10px 0 16px}
   .menu-btn{display:block}
@@ -331,14 +331,28 @@ p{margin:0 0 1em}
 .fixes li::before,.mig-points li::before{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 5.2l2 2 4-4.4' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .fixes li a{display:block;font-weight:700;color:var(--ink);text-decoration:none}
 .fixes li a:hover{color:var(--brand);text-decoration:underline}
-/* paired lists: each problem sits level with the app that fixes it */
+.path-lead{margin:-10px 0 24px;color:var(--muted);max-width:34em}
+/* paired block (Zoho): drawing beside the heading, then a full-width list with each problem level with its app */
 @media (min-width:601px){
-  .path-cols.paired{row-gap:0;grid-template-rows:auto repeat(var(--rows),auto)}
-  .path-cols.paired>div{display:grid;grid-row:1/-1;grid-template-rows:subgrid}
+  .path-cols.paired{grid-template-rows:auto repeat(var(--rows),auto);row-gap:0}
+  .path-cols.paired>div{display:grid;grid-row:1/-1;grid-template-rows:subgrid;padding:20px 24px 10px}
   .path-cols.paired ul{grid-row:2/-1;grid-template-rows:subgrid;row-gap:0}
-  .path-cols.paired li{padding-top:10px;padding-bottom:10px}
-  .path-cols.paired li::before{top:11px}
+  .path-cols.paired li{display:flex;flex-direction:column;justify-content:center;padding-top:12px;padding-bottom:12px}
+  .path-cols.paired li::before{top:50%;margin-top:-9px}
   .path-cols.paired li+li{border-top:1px solid var(--line)}
+}
+@media (min-width:901px){
+  .path.path-paired{column-gap:16px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:1fr auto auto auto auto 1fr;row-gap:0}
+  .path-paired .path-media{grid-column:1;grid-row:1/7}
+  .path-paired .path-media img{max-width:400px}
+  .path-paired .path-body{display:contents}
+  .path-paired .eyebrow,.path-paired h3,.path-paired .path-lead,.path-paired .path-cta{grid-column:2}
+  .path-paired .eyebrow{grid-row:2}.path-paired h3{grid-row:3}.path-paired .path-lead{grid-row:4}
+  .path-paired .path-cta{grid-row:5;margin-top:0}
+  .path-paired .path-cols{grid-column:1/-1;grid-row:7;margin-top:36px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+}
+@media (min-width:1101px){
+  .path-cols.paired .fixes li{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center}
 }
 .path-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
 .path-link{font-weight:600;text-decoration:none}
