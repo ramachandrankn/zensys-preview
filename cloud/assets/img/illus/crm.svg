@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- Zensys Zoho apps: two people shaking hands in front of a dashboard (Analytics), a visit calendar (FSM)
        and a contact card (CRM), with a signed invoice (Books, Sign) flowing in. -->
-  <!-- background blob and gears -->
+  <!-- background blob and gear -->
   <path d="M352 82c40 46 34 136-16 178s-148 40-218 16S12 214 22 144 94 28 176 22s136 14 176 60z" fill="#EEEDF9"/>
   <g fill="#DCD9F1">
     <path d="M330 22l6 1 2 8 6 3 7-4 4 4-4 7 3 6 8 2 1 6-1 6-8 2-3 6 4 7-4 4-7-4-6 3-2 8h-12l-2-8-6-3-7 4-4-4 4-7-3-6-8-2v-12l8-2 3-6-4-7 4-4 7 4 6-3 2-8z"/>
-    <path d="M206 236l8 1 2 10 8 4 9-5 6 6-5 9 4 8 10 2v16h-96v-16l10-2 4-8-5-9 6-6 9 5 8-4 2-10z"/>
   </g>
   <circle cx="336" cy="46" r="9" fill="#EEEDF9"/>
 
@@ -78,6 +77,6 @@
   <g stroke="#2E2870" stroke-width="2.5"><path d="M186 164c6-4 12-4 18 0l6 6c-4 4-10 6-16 4z" fill="#C98B64"/><path d="M206 162c-6 0-12 4-14 10 6 2 12 2 16-2z" fill="#8E5A3B"/></g>
 
   <!-- sparkles -->
-  <path d="M38 64l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM384 196l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#453E8F"/>
+  <path d="M38 64l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM386 58l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="#453E8F"/>
   <path d="M186 22v10M181 27h10" stroke="#2E2870" stroke-width="2.5"/>
 </svg>

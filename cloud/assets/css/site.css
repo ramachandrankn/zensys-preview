@@ -309,11 +309,20 @@ p{margin:0 0 1em}
 @media (max-width:800px){.intents{justify-content:flex-start}.intents span{width:100%}}
 
 /* problem → fix blocks, one per reason a visitor arrives */
-.paths-head{margin-bottom:48px}
+.section-head.paths-head{max-width:none;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.paths-head h2,.paths-head p{margin:0}
+.paths-head p{margin-top:12px}
+/* heading left, intro right, on the same two columns as the Zoho block below */
+@media (min-width:901px){
+  .paths-head{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-items:end}
+  .paths-head h2 span{display:block}
+  .paths-head p{margin:0 0 4px}
+}
 .path{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:stretch;scroll-margin-top:84px}
 .path+.path{margin-top:clamp(56px,7vw,88px)}
-.path:nth-of-type(even){grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
-.path:nth-of-type(even) .path-media{order:2}
+/* drawings alternate sides: right, left, right */
+.path:nth-of-type(odd){grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.path:nth-of-type(odd) .path-media{order:2}
 /* line-art illustrations sit on the white page, centred beside the text */
 .path-media{display:flex;align-items:center;justify-content:center}
 .path-media img{width:100%;max-width:520px;height:auto}
@@ -330,11 +339,11 @@ p{margin:0 0 1em}
 .pains li::before{background-color:rgba(213,48,41,.12);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 2l6 6M8 2L2 8' stroke='%23D53029' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E")}
 .fixes li::before,.mig-points li::before{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 5.2l2 2 4-4.4' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .path-lead{margin:-10px 0 0;color:var(--muted);max-width:34em}
-/* Zoho block: drawing beside the heading, then a full-width grid of app tiles */
+/* Zoho block: heading on the left edge, drawing ending on the right edge, then a full-width grid of app tiles */
 .path.path-apps{align-items:center;column-gap:16px;row-gap:36px}
-.path-apps .path-media img{max-width:400px}
-.path-apps .app-tiles{grid-column:1/-1}
-@media (min-width:901px){.path.path-apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.path-apps .path-media img{max-width:440px}
+.path-apps .app-tiles{grid-column:1/-1;order:3}
+@media (min-width:901px){.path.path-apps{grid-template-columns:repeat(2,minmax(0,1fr))}.path-apps .path-media{justify-content:flex-end}}
 .path-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
 .path-link{font-weight:600;text-decoration:none}
 /* Zoho app tiles: official logos on white cards */
@@ -350,7 +359,7 @@ p{margin:0 0 1em}
 @media (max-width:1000px){.app-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.app-tiles{grid-template-columns:1fr}}
 .path-link:hover span{display:inline-block;transform:translateX(3px)}
-@media (max-width:900px){.path,.path:nth-of-type(even){grid-template-columns:1fr}.path:nth-of-type(even) .path-media{order:0}.path-media img{max-width:420px}}
+@media (max-width:900px){.path,.path:nth-of-type(odd){grid-template-columns:1fr}.path:nth-of-type(odd) .path-media{order:0}.path-media img{max-width:420px}}
 @media (max-width:600px){.path-cols{grid-template-columns:1fr}}
 
 /* CRM migration spotlight */
