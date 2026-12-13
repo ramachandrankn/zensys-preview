@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 12 226 180" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Phone crop of hero-sms.svg (generated: keep in step with it). Zensys hero door, bulk SMS: a phone receiving a sample OTP and an alert, sent from a server, beside a
+       delivery report with delivered, pending and failed counts. Objects only, sample values. -->
+  <path d="M290 54c30 36 26 98-12 126s-112 26-164 10S10 148 20 96 78 12 140 10s120 8 150 44z" fill="#EEEDF9"/>
+
+  <!-- server sending -->
+  <g stroke="#2E2870" stroke-width="2.5">
+    <rect x="10" y="72" width="46" height="24" rx="5" fill="#fff"/>
+    <rect x="10" y="100" width="46" height="24" rx="5" fill="#fff"/>
+  </g>
+  <g fill="#453E8F"><circle cx="20" cy="84" r="3"/><circle cx="20" cy="112" r="3"/></g>
+  <g fill="#DCD9F1"><rect x="29" y="81" width="20" height="6" rx="3"/><rect x="29" y="109" width="20" height="6" rx="3"/></g>
+  <path d="M62 98c8-2 14-2 20 0" stroke="#453E8F" stroke-width="2.5" stroke-dasharray="3 6"/>
+  <path d="M79 92l7 6-7 6" stroke="#453E8F" stroke-width="2.5"/>
+
+  <!-- phone -->
+  <rect x="94" y="16" width="90" height="172" rx="14" fill="#fff" stroke="#2E2870" stroke-width="3"/>
+  <path d="M129 27h20" stroke="#2E2870" stroke-width="3"/>
+  <!-- OTP message -->
+  <path d="M104 40h70a6 6 0 0 1 6 6v30a6 6 0 0 1-6 6h-62l-8 7v-43a6 6 0 0 1 6-6z" fill="#E9E7F7" stroke="#2E2870" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="111" y="57" font-size="11" fill="#2E2870">Your OTP is</text>
+    <text x="111" y="75" font-size="15" letter-spacing="2" fill="#D53029">4821</text>
+  </g>
+  <!-- alert message -->
+  <path d="M104 98h70a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6h-62l-8 7v-37a6 6 0 0 1 6-6z" fill="#fff" stroke="#2E2870" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="11" fill="#2E2870">
+    <text x="111" y="114">Order sent</text>
+  </g>
+  <rect x="111" y="121" width="44" height="6" rx="3" fill="#DCD9F1"/>
+  <g fill="#E9E7F7"><rect x="104" y="152" width="70" height="8" rx="4"/><rect x="104" y="166" width="48" height="8" rx="4"/></g>
+
+  <!-- delivery report -->
+  <rect x="194" y="34" width="118" height="138" rx="10" fill="#fff" stroke="#2E2870" stroke-width="3"/>
+  <text x="205" y="55" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#2E2870">Delivery report</text>
+  <path d="M205 64h96" stroke="#E9E7F7" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#2E2870">
+    <text x="222" y="86">Delivered</text>
+    <text x="222" y="116">Pending</text>
+    <text x="222" y="146">Failed</text>
+  </g>
+  <circle cx="211" cy="82" r="6" fill="#1E7A57"/>
+  <path d="M208 82l2 2 3.5-4" stroke="#fff" stroke-width="1.7"/>
+  <circle cx="211" cy="112" r="6" fill="#453E8F"/>
+  <path d="M211 109v3.5l2 1.5" stroke="#fff" stroke-width="1.6"/>
+  <circle cx="211" cy="142" r="6" fill="#D53029"/>
+  <path d="M208.5 139.5l5 5m0-5l-5 5" stroke="#fff" stroke-width="1.6"/>
+  <rect x="222" y="92" width="80" height="6" rx="3" fill="#E9E7F7"/><rect x="222" y="92" width="76" height="6" rx="3" fill="#1E7A57"/>
+  <rect x="222" y="122" width="80" height="6" rx="3" fill="#E9E7F7"/><rect x="222" y="122" width="8" height="6" rx="3" fill="#453E8F"/>
+  <rect x="222" y="152" width="80" height="6" rx="3" fill="#E9E7F7"/><rect x="222" y="152" width="4" height="6" rx="3" fill="#D53029"/>
+</svg>

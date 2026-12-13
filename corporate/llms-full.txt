@@ -1,0 +1,548 @@
+# Zensys: full service information
+
+Zensys is a Chennai-based software company, founded in 2008, that implements Zoho apps, payroll software (on-premises and cloud) and bulk SMS platforms for businesses across India. It is an authorized Zoho partner and has completed 200+ payroll installations, with a particular focus on the automobile and manufacturing sector.
+
+## Bigin by Zoho CRM, set up for your business
+URL: https://zensys.in/service/bigin-by-zoho-crm/
+
+Bigin by Zoho CRM implementation by Zensys, an authorized Zoho partner in Chennai. Pipelines, WhatsApp and email integration, automation, data migration and training.
+
+**Bigin by Zoho CRM** is Zoho’s pipeline-based CRM for small businesses. It keeps leads, deals, calls, emails and WhatsApp chats in one place and automates follow-ups. **Zensys is an authorized Zoho partner** in Chennai: we customise Bigin to your process, migrate data from spreadsheets or other CRMs, train your team and support you after go-live. You can also buy Bigin licences through us.
+
+- Pipeline management: Visual pipelines for each team or product, with connected pipelines that follow a customer from enquiry to delivery.
+- Contacts and customers: Every lead, contact and company with its full history. Import spreadsheets and capture enquiries with web forms.
+- Multichannel communication: Built-in telephony, WhatsApp, email and mass email, plus meetings through Zoho Meeting, Microsoft Teams or Zoom.
+- Automation: Workflow rules for reminders, tasks and emails, plus Zoho Flow and Zapier integrations.
+- Team collaboration: Activities, calendar view, @mentions, team pipelines and Microsoft Teams integration.
+- Data administration: Roles and profiles, audit logs, stage transition rules and duplicate management.
+- Dashboards: Track pipeline value and team performance, with Zoho Analytics for deeper reports.
+- Mobile apps: Access customers and deals on Android and iOS while you are on the move.
+
+## How we implement Bigin
+
+1. **Requirement discussion** to understand how your team sells today.
+2. **Live product demo** showing how Bigin fits your business.
+3. **Setup and customisation** of modules, fields and pipelines.
+4. **Data migration** of contacts and records from spreadsheets or other CRMs.
+5. **User training** for daily use.
+6. **Go live** and launch the CRM.
+7. **Ongoing support** whenever you need it.
+
+Ready to try it? [Start a Bigin account through Zensys](https://store.zoho.in/ResellerCustomerSignUp.do?id=368c026bf1b9eb87fb779ec26c8a9316) or [book a demo](/contact-us/).
+
+Q: What is Bigin by Zoho CRM?
+A: Bigin is a simple, pipeline-centric CRM from Zoho built for small businesses. It manages leads, deals, follow-ups and customer communication in one place without the complexity of a full enterprise CRM.
+
+Q: Is Zensys an authorized Zoho partner?
+A: Yes. Zensys is an authorized Zoho partner in Chennai. We implement, customise and support Bigin, and you can purchase Zoho licences through us.
+
+Q: Can you move our data from Excel or another CRM?
+A: Yes. We clean, map and import your spreadsheet or existing CRM data, merging duplicates so you start with a reliable customer database.
+
+Q: Does Bigin work with WhatsApp?
+A: Yes. Bigin includes WhatsApp integration, so conversations stay attached to the customer record.
+
+Q: What does the implementation include?
+A: Requirement discussion, a live demo, setup and customisation of modules, fields and pipelines, data migration, user training, go-live and ongoing support.
+
+## Zoho CRM, set up around how your team sells
+URL: https://zensys.in/service/zoho-crm/
+
+Zoho CRM implementation by Zensys, an authorized Zoho partner in Chennai: sales processes, automation, territories, forecasting, data migration, integration and training.
+
+**Zoho CRM** is Zoho’s full-featured CRM for growing and multi-team sales organisations. It manages leads, contacts, deals and activities, enforces your sales process, automates follow-ups and forecasts revenue. **Zensys is an authorized Zoho partner** in Chennai: we configure Zoho CRM around your process, migrate data from spreadsheets, Bigin or other CRMs, connect it to your other systems, train your team and support you after go-live.
+
+- Leads, contacts and deals: Every customer and opportunity with its full history, captured from web forms, email, phone and imports.
+- Sales process control: Blueprint guides each deal through your stages, so the right steps happen in the right order.
+- Workflow automation: Assignment rules, reminders, follow-up emails and approvals run without anyone chasing them.
+- Territories and teams: Split leads and accounts by region, product or team, with the right access for each role.
+- Forecasting and reports: Sales forecasts, targets and dashboards that show what will close and who is on track.
+- Multichannel: Email, telephony and social conversations tracked against the customer record.
+- Customisation: Custom modules, fields, layouts and views shaped around your business.
+- Connected to Zoho apps: Works with Zoho Books for quotes and invoices, Zoho Analytics for deeper reports and Zoho Sign for signed deals.
+
+## How we implement Zoho CRM
+
+1. **Requirement discussion** about how your team sells today: stages, teams, approvals and reports.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of modules, fields, layouts, process rules and automation.
+4. **Data and integration**: data moved from spreadsheets, Bigin or your old CRM, and Zoho CRM connected to the systems you already use.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Comparing CRMs? See [Bigin by Zoho CRM](/service/bigin-by-zoho-crm/) for smaller teams, or [book a demo](/contact-us/) and we’ll recommend the right fit.
+
+Q: What is the difference between Zoho CRM and Bigin?
+A: Bigin is a simpler, pipeline-based CRM for small businesses. Zoho CRM is the full CRM for growing sales teams that need process rules, territories, forecasting and deeper customisation. We can help you choose, and move you from Bigin to Zoho CRM when you outgrow it.
+
+Q: Can you move our data from Excel, Bigin or another CRM?
+A: Yes. We clean, map and import your existing data, merging duplicates so your team starts with a reliable customer database.
+
+Q: Can Zoho CRM connect to our accounting and other systems?
+A: Yes. Zoho CRM connects natively with Zoho Books and other Zoho apps, and with other software through Zoho Flow or APIs. We set up the integrations you need.
+
+Q: What does the implementation include?
+A: Requirement discussion, a live demo, setup and customisation, data migration, integrations, user training, go-live and ongoing support.
+
+## Zoho Books, set up for your business
+URL: https://zensys.in/service/zoho-books/
+
+Zoho Books setup by Zensys, an authorized Zoho partner in Chennai: GST invoicing, e-invoicing, bank reconciliation, expenses, reports, data migration and training.
+
+**Zoho Books** is Zoho’s online accounting software, built for Indian GST. It handles invoices, bills, expenses, bank reconciliation, GST returns and financial reports in one place. **Zensys is an authorized Zoho partner** in Chennai: we set up Zoho Books for your business, migrate your opening balances and masters, connect it to your CRM, train your accounts team and support you after go-live.
+
+- GST-ready invoicing: Quotes, sales orders and GST invoices, with e-invoicing and e-way bills for businesses that need them.
+- Bills and expenses: Track purchases, vendor bills and employee expenses, with approvals where you need them.
+- Banking: Bank feeds and reconciliation, so your books match your bank without manual ticking.
+- GST and TDS: Tax applied correctly on every transaction, with the data ready for GST returns.
+- Payments: Collect payments online and send automatic reminders for overdue invoices.
+- Reports: Profit and loss, balance sheet, cash flow, receivables and payables, on demand.
+- Customer and vendor portals: Customers can view and pay invoices; vendors can see bills and payments.
+- Connected to your CRM: Works with Zoho CRM and Bigin, so quotes and invoices come straight from the deal.
+
+## How we implement Zoho Books
+
+1. **Requirement discussion** with your accounts team about your current process, taxes and reports.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of the chart of accounts, taxes, invoice templates, approvals and user roles.
+4. **Data and integration**: opening balances and masters moved from your current software or spreadsheets, and Zoho Books connected to your CRM.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Want sales and accounts in one flow? Pair Zoho Books with [Zoho CRM](/service/zoho-crm/) or [Bigin](/service/bigin-by-zoho-crm/), or [book a demo](/contact-us/).
+
+Q: Is Zoho Books GST compliant?
+A: Yes. Zoho Books is built for Indian GST, including GST invoices, e-invoicing and e-way bills, and the data needed for GST returns.
+
+Q: Can you move our accounts from Tally or spreadsheets?
+A: Yes. We move your chart of accounts, opening balances, customers, vendors and items so you can start in Zoho Books from a clean position.
+
+Q: Can Zoho Books work with our CRM?
+A: Yes. Zoho Books connects with Zoho CRM and Bigin, so customers, quotes and invoices stay in step between sales and accounts.
+
+Q: What does the implementation include?
+A: Requirement discussion, a live demo, setup of accounts, taxes and templates, data migration, CRM integration, user training, go-live and ongoing support.
+
+## Zoho Analytics: your business data, in one view
+URL: https://zensys.in/service/zoho-analytics/
+
+Zoho Analytics setup by Zensys, an authorized Zoho partner in Chennai: dashboards and reports across your Zoho apps and other data sources, with training and support.
+
+**Zoho Analytics** is Zoho’s business intelligence and reporting platform. It pulls data from Zoho apps, spreadsheets, databases and other software into dashboards and reports that update on their own. **Zensys is an authorized Zoho partner** in Chennai: we connect your data sources, build the dashboards your team needs, train your users and support you as your reporting grows.
+
+- Connect your data: Bring in data from Zoho CRM, Books, Bigin and other apps, plus spreadsheets, databases and cloud software.
+- Reports and dashboards: Charts, pivot tables and dashboards built with drag and drop.
+- Blend data: Combine sales, finance and operations data to answer questions no single system can.
+- Automatic refresh: Data syncs on a schedule, so reports are current without anyone exporting spreadsheets.
+- Ask in plain language: Zia, Zoho’s AI assistant, answers questions about your data and highlights trends.
+- Share and schedule: Share dashboards with the right people, or email them on a schedule.
+- Access control: Decide who can see which reports and which rows of data.
+- Embed: Put dashboards inside your own portals or apps where needed.
+
+## How we implement Zoho Analytics
+
+1. **Requirement discussion** about the decisions you want to make and the numbers you track today.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of data connections, reports and dashboards.
+4. **Data and integration**: your Zoho apps, spreadsheets and other systems connected and set to sync on a schedule.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Already on [Zoho CRM](/service/zoho-crm/), [Bigin](/service/bigin-by-zoho-crm/) or [Zoho Books](/service/zoho-books/)? Analytics is the natural next step. [Book a demo](/contact-us/).
+
+Q: What data can Zoho Analytics report on?
+A: Data from Zoho apps such as Zoho CRM, Bigin and Zoho Books, plus spreadsheets, databases and many other business applications.
+
+Q: Do we need a data team to use it?
+A: No. We set up the data connections and the first dashboards, then train your team to build and change reports themselves.
+
+Q: Can it combine data from different systems?
+A: Yes. Zoho Analytics can blend data from several sources, for example sales from your CRM with collections from your accounting software.
+
+Q: What does the implementation include?
+A: Requirement discussion, a live demo, data connections, report and dashboard design, user training, go-live and ongoing support.
+
+## Custom business apps on Zoho Creator
+URL: https://zensys.in/service/zoho-creator/
+
+Custom business apps on Zoho Creator, built by Zensys, an authorized Zoho partner in Chennai: forms, workflows, reports, portals and mobile apps, with training and support.
+
+**Zoho Creator** is Zoho’s low-code platform for building custom business applications: forms, workflows, approvals, reports and portals, with web and mobile apps from one build. **Zensys is an authorized Zoho partner** in Chennai: we design and build Creator apps around your process, connect them to your other systems, train your users and support the app as your needs change.
+
+- Forms and data: Capture the information your process needs, with validation so it comes in clean.
+- Workflows and approvals: Route requests to the right person, send alerts and move work forward automatically.
+- Reports and dashboards: Lists, calendars, charts and dashboards over your app’s data.
+- Mobile apps: Every Creator app also works on Android and iOS, including offline data capture.
+- Portals: Give customers, vendors or dealers their own secure view of the app.
+- Integrations: Connect to Zoho CRM, Books and other Zoho apps, and to outside systems through APIs.
+- Custom logic: Business rules written in Deluge, Zoho’s scripting language, for anything forms and workflows can’t do alone.
+- Grows with you: Change fields, steps and reports as your process changes, without starting over.
+
+## How we build your Zoho Creator app
+
+1. **Requirement discussion** about the process you want to put into an app: who does what, and what slows it down.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of forms, workflows, approvals, reports and user roles.
+4. **Data and integration**: existing records moved in from spreadsheets or other systems, and the app connected to your other software.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Not sure if you need a custom app or an existing Zoho product? [Book a free consultation](/contact-us/) and we’ll tell you honestly.
+
+Q: What kind of apps can be built on Zoho Creator?
+A: Apps for processes that standard software doesn’t fit: for example service requests, inspections, order tracking, approvals, dealer and vendor management, or internal registers.
+
+Q: Do the apps work on mobile?
+A: Yes. Apps built on Zoho Creator run on the web and on Android and iOS.
+
+Q: Can a Creator app connect to our other systems?
+A: Yes. Creator connects to other Zoho apps directly and to outside systems through APIs and Zoho Flow.
+
+Q: What does the project include?
+A: Requirement discussion, a live demo or prototype, app design and build, data migration, integrations, user training, go-live and ongoing support.
+
+## Zoho Flow: connect your apps, automate the hand-offs
+URL: https://zensys.in/service/zoho-flow/
+
+Zoho Flow integrations by Zensys, an authorized Zoho partner in Chennai: connect Zoho and other apps, automate workflows between them, with monitoring and support.
+
+**Zoho Flow** is Zoho’s integration platform. It connects Zoho apps with each other and with other software, so that an event in one system, such as a new lead, a signed document or a paid invoice, automatically triggers actions in another. **Zensys is an authorized Zoho partner** in Chennai: we design and build your integrations, test them with real data, monitor them after go-live and change them as your process evolves.
+
+- Ready-made connectors: Connect Zoho apps and many popular business applications without writing code.
+- Triggers and actions: When something happens in one app, Flow carries out the next steps in others.
+- Logic: Decisions, delays and conditions, so each record follows the right path.
+- Custom functions: Scripts for data transformations and cases no connector covers.
+- Webhooks: Connect systems that aren’t in the connector library.
+- History and alerts: See every run, spot failures and fix them before they become problems.
+- Multi-step flows: One event can update several systems in sequence.
+- Built for Zoho: Deep links across Zoho CRM, Bigin, Books, Creator, Sign and more.
+
+## How we build your integrations
+
+1. **Requirement discussion** about where data is re-typed or hand-offs get missed today.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of flows, triggers, conditions and custom functions.
+4. **Data and integration**: each integration tested with real records before it goes live.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Flow works best alongside [Zoho CRM](/service/zoho-crm/), [Zoho Books](/service/zoho-books/) and [Zoho Creator](/service/zoho-creator/). [Book a demo](/contact-us/) to map your hand-offs.
+
+Q: What can Zoho Flow connect?
+A: Zoho apps such as Zoho CRM, Bigin, Books, Creator and Sign, plus many widely used business applications. Systems without a connector can often be linked through webhooks.
+
+Q: What kind of tasks can be automated?
+A: Hand-offs between systems: for example creating an invoice when a deal is won, adding web leads to your CRM, or updating records when a document is signed.
+
+Q: What happens if an integration fails?
+A: Zoho Flow keeps a history of every run. We set up alerts and help you fix and rerun anything that fails.
+
+Q: What does the project include?
+A: Requirement discussion, a live demo, integration design and build, testing with real data, training, go-live and ongoing support.
+
+## Zoho FSM for your field service teams
+URL: https://zensys.in/service/zoho-fsm/
+
+Zoho FSM setup by Zensys, an authorized Zoho partner in Chennai: work orders, technician scheduling and dispatch, service reports, assets and maintenance plans.
+
+**Zoho FSM** is Zoho’s field service management software. It manages service requests, work orders, technician scheduling and dispatch, on-site service reports and customer assets, with a mobile app for technicians. **Zensys is an authorized Zoho partner** in Chennai: we set up Zoho FSM around your service process, move your customer and asset data in, connect it to your CRM and accounts, train your team and support you after go-live.
+
+- Requests and work orders: Turn customer requests into work orders with the right services, parts and priority.
+- Scheduling and dispatch: See who is free and where, and assign jobs from a dispatch console.
+- Technician mobile app: Technicians get job details, directions and checklists on their phones.
+- Service reports: Record work done, parts used, photos and the customer’s signature on site.
+- Estimates and invoices: Send estimates before the job and invoice after it, with Zoho Books or Zoho Invoice.
+- Assets: Track installed equipment at each customer site and its service history.
+- Maintenance plans: Schedule recurring preventive maintenance so it happens without reminders.
+- Connected to CRM: Works with Zoho CRM, so sales and service see the same customer.
+
+## How we implement Zoho FSM
+
+1. **Requirement discussion** with your service head about requests, scheduling and reporting today.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of services, parts, work order stages, schedules and service report templates.
+4. **Data and integration**: customers, sites and assets moved in, and Zoho FSM connected to your CRM and accounts.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Run sales and service together with [Zoho CRM](/service/zoho-crm/), or [book a demo](/contact-us/) of Zoho FSM.
+
+Q: Who is Zoho FSM for?
+A: Businesses whose teams install, repair or maintain equipment at customer sites, such as HVAC, electrical, facility management, equipment dealers and service contractors.
+
+Q: Can technicians use it on their phones?
+A: Yes. Zoho FSM has a mobile app for technicians to see jobs, update status, record work and capture customer signatures.
+
+Q: Does it handle preventive maintenance?
+A: Yes. Maintenance plans schedule recurring visits for customer assets automatically.
+
+Q: What does the implementation include?
+A: Requirement discussion, a live demo, setup of services, work orders and schedules, data migration, CRM and accounts integration, technician training, go-live and ongoing support.
+
+## Zoho Sign: get documents signed without the paper chase
+URL: https://zensys.in/service/zoho-sign/
+
+Zoho Sign setup by Zensys, an authorized Zoho partner in Chennai: digital signatures for quotes, contracts and HR documents, templates, Aadhaar eSign and integrations.
+
+**Zoho Sign** is Zoho’s digital signature software. It lets you send quotes, contracts, offer letters and other documents for signature online, track who has signed, and keep a full audit trail. In India it supports Aadhaar-based eSign. **Zensys is an authorized Zoho partner** in Chennai: we set up your templates and signing workflows, connect Zoho Sign to your CRM and other apps, train your team and support you after go-live.
+
+- Send for signature: Upload a document, place the fields and send it to one or several signers, in the order you set.
+- Templates: Reusable templates for documents you send often, such as quotes, agreements and offer letters.
+- Aadhaar eSign: Signers in India can sign with Aadhaar-based eSign where a stronger signature is needed.
+- Audit trail: A record of who viewed and signed each document, and when.
+- Bulk send: Send the same document to many people at once, each signing their own copy.
+- Sign forms: Publish a signable form on your website for people to fill and sign themselves.
+- Reminders and status: Automatic reminders, and a clear view of what is waiting on whom.
+- Connected to Zoho apps: Send documents straight from Zoho CRM, Bigin, Books or Creator.
+
+## How we set up Zoho Sign
+
+1. **Requirement discussion** about which documents you send, who signs them and in what order.
+2. **Live product demo** using examples from your business.
+3. **Setup and customisation** of templates, signing workflows, branding and user roles.
+4. **Data and integration**: Zoho Sign connected to your CRM, accounts or HR process so documents go out from where you already work.
+5. **User training** for the people who will use it every day.
+6. **Go live**, with us on hand for the first weeks.
+7. **Ongoing support** for questions, changes and new requirements.
+
+Close deals faster by pairing Zoho Sign with [Zoho CRM](/service/zoho-crm/) or [Bigin](/service/bigin-by-zoho-crm/). [Book a demo](/contact-us/).
+
+Q: Are signatures from Zoho Sign legally valid in India?
+A: Electronic signatures are recognised under India’s Information Technology Act, 2000, and Zoho Sign also supports Aadhaar-based eSign. For documents with special legal requirements, check with your legal adviser.
+
+Q: Can we send documents from our CRM?
+A: Yes. Zoho Sign works with Zoho CRM and Bigin, so quotes and contracts can be sent and tracked from the customer record.
+
+Q: Can many people sign the same document?
+A: Yes. You can set several signers and the order in which they sign, or use bulk send for many separate copies.
+
+Q: What does the setup include?
+A: Requirement discussion, a live demo, templates and signing workflows, integration with your other apps, user training, go-live and ongoing support.
+
+## Authorized Zoho partner in Chennai
+URL: https://zensys.in/services/zoho-authorized-partner-in-chennai/
+
+Zensys is an authorized Zoho partner in Chennai for Bigin, Zoho CRM, Books, Analytics, Creator, Flow, FSM and Sign: setup, migration, integration, training and ongoing support.
+
+**Zensys is an authorized Zoho partner based in Guindy, Chennai.** We implement and customise **Bigin by Zoho CRM, Zoho CRM, Zoho Books, Zoho Analytics, Zoho Creator, Zoho Flow, Zoho FSM and Zoho Sign**, connect them to each other and to your other systems, migrate your data, train your team and provide ongoing support. Because Zensys also provides payroll software and SMS services, businesses can work with one partner for sales, payroll and customer communication instead of several vendors.
+
+- Implementation across Zoho apps: Bigin or Zoho CRM, Books, FSM and the rest set up correctly from the start, with modules, fields and workflows configured for your process.
+- Apps that work together: Zoho apps connected to each other and to your existing systems, so data is entered once and flows where it is needed.
+- Business-specific customisation: Every setup is configured around your actual workflow, not a generic template.
+- Data migration: Records moved from spreadsheets, legacy systems or another CRM without disrupting operations.
+- Training and onboarding: Hands-on training so your team uses the system confidently from day one.
+- One partner, several systems: CRM, payroll and SMS from one team, with a single point of contact for support.
+- Licences through Zensys: Buy and renew Zoho licences through your partner.
+
+## Zoho products we work with
+
+### Bigin by Zoho CRM {#bigin}
+
+A simple, pipeline-based CRM for small businesses. See the [Bigin by Zoho CRM page](/service/bigin-by-zoho-crm/) for what we set up.
+
+### Zoho CRM {#zoho-crm}
+
+Zoho's full CRM for growing sales teams: leads, deals, forecasting, territories and sales automation, customised to how your team sells. [More about Zoho CRM](/service/zoho-crm/).
+
+### Zoho Books {#zoho-books}
+
+Online accounting with GST-ready invoicing, expenses, bank reconciliation and financial reports, linked to your CRM so quotes and invoices stay in step. [More about Zoho Books](/service/zoho-books/).
+
+### Zoho Analytics {#zoho-analytics}
+
+Reports and dashboards that pull together data from your Zoho apps and other sources, so you can see sales, finance and operations in one place. [More about Zoho Analytics](/service/zoho-analytics/).
+
+### Zoho Creator {#zoho-creator}
+
+A low-code platform for building custom business apps, for processes that off-the-shelf software doesn't cover. [More about Zoho Creator](/service/zoho-creator/).
+
+### Zoho Flow {#zoho-flow}
+
+Integrations and automated workflows between Zoho apps and other software, so data moves between systems without copying it by hand. [More about Zoho Flow](/service/zoho-flow/).
+
+### Zoho FSM {#zoho-fsm}
+
+Field service management: work orders, technician scheduling and dispatch, and service reports from the field. [More about Zoho FSM](/service/zoho-fsm/).
+
+### Zoho Sign {#zoho-sign}
+
+Digital signatures for quotes, contracts and HR documents, with a record of who signed what and when. [More about Zoho Sign](/service/zoho-sign/).
+
+## How implementation works
+
+The same process applies whichever solution, or combination of solutions, you choose:
+
+1. **Requirement discussion** about your current workflow and challenges.
+2. **Live product demo** showing exactly how the solution would work for you.
+3. **Setup and customisation** of modules, fields and workflows.
+4. **Data migration** from spreadsheets or other systems.
+5. **User training** so your team is confident from day one.
+6. **Go live** and start working from the new system.
+7. **Ongoing support** for questions and adjustments.
+
+Tell us which Zoho apps you're considering, or [book a free consultation](/contact-us/) and we'll suggest the right mix.
+
+Q: What does Zensys do as an authorized Zoho partner?
+A: Zensys implements, customises and supports Zoho apps, including data migration, integration and user training, and can supply Zoho licences.
+
+Q: Which Zoho products does Zensys work with?
+A: Bigin by Zoho CRM, Zoho CRM, Zoho Books, Zoho Analytics, Zoho Creator, Zoho Flow, Zoho FSM and Zoho Sign.
+
+Q: Can Zensys set up CRM, payroll and SMS together?
+A: Yes. Many businesses combine Bigin or Zoho CRM with Zensys payroll software and SMS, and we set them up to work together.
+
+Q: Which businesses do you work with?
+A: Startups, SMEs and established companies across manufacturing, retail, healthcare, education, finance, logistics, IT and professional services.
+
+Q: How long does implementation take?
+A: It depends on the scope and number of solutions. We agree a timeline after the requirement discussion.
+
+Q: Where is Zensys located?
+A: Our office is at INNOV8 SKCL Tech Square, Lawsar Street, SIDCO Industrial Estate, Guindy, Chennai 600032. We serve clients across Tamil Nadu and India.
+
+## On-premises payroll software
+URL: https://zensys.in/service/payroll-software-on-premises/
+
+On-premises payroll software with biometric time office, leave, employee self-service and PF, ESI, PT, TDS compliance. 200+ installations since 2008. Chennai, Tamil Nadu.
+
+**Zensys On-Premises Payroll** is payroll and time office software installed inside your own network. It calculates salaries, pulls attendance from biometric devices, tracks leave and shifts, and produces PF, ESI, PT and TDS reports. Zensys has deployed it in **200+ installations since 2008**, with a strong track record in the automobile sector.
+
+- Payroll processing: Monthly salary processing with deductions and overtime worked out automatically, and a payslip for every employee.
+- Time office with biometrics: Attendance flows in from biometric devices. Shifts, late entries and overtime are worked out before the pay run, even in multi-shift setups.
+- Leave tracking: Leave types, balances and approvals kept in the same system, so loss of pay is calculated without a separate register.
+- Employee self-service: Employees view payslips, apply for leave and update personal details without calling HR.
+- Statutory compliance: PF, ESI, professional tax and TDS calculated automatically, with statutory forms and reports kept up to date.
+- Integrations: Supports integrations with other enterprise systems and applications when your setup needs it.
+
+## Who it's for
+
+On-premises payroll suits organisations that want full control over where salary and employee data lives: manufacturing plants, automobile component makers, financial services firms and companies with an in-house IT team. It also works well where attendance comes from several biometric devices across multiple shifts.
+
+## How we implement it
+
+1. **Requirement discussion** to understand your salary structure, shifts and devices.
+2. **Live demo** of how the software fits your process.
+3. **Setup and customisation** on your server: salary heads, leave rules and approvals.
+4. **Data migration** of employee records from your current system.
+5. **User training** for HR and payroll staff.
+6. **Go live**, with ongoing support from our team.
+
+Not sure which deployment fits? Read our comparison of [on-premises vs cloud payroll](/blog/on-premise-vs-cloud-payroll-software-pick-the-right-for-business/).
+
+Q: What is on-premises payroll software?
+A: Payroll software that is installed and runs on your company's own server or network, instead of on a vendor's cloud. Your payroll and employee data stays inside your premises and under your IT policies.
+
+Q: Does Zensys payroll integrate with biometric attendance machines?
+A: Yes. The time office module takes punches from biometric devices, applies shift rules, late marks and overtime, and passes attendance directly to the monthly payroll.
+
+Q: Which statutory deductions does it handle?
+A: Provident Fund (PF), Employee State Insurance (ESI), Professional Tax (PT) and TDS, along with the statutory forms and reports needed for filing and audits.
+
+Q: Can it handle multiple shifts and contract labour?
+A: Yes. Multi-shift attendance, overtime and leave are managed in the same system, which is why the software has a long track record in automobile and manufacturing plants.
+
+Q: How many companies use Zensys payroll?
+A: Zensys has completed more than 200 payroll installations across industries since 2008.
+
+Q: Should we choose on-premises or cloud payroll?
+A: Choose on-premises if you want payroll data on your own server, need deep biometric integration on the shop floor, or have strict internal data policies. Choose [cloud payroll](/service/cloud-based-software/) if you want access from anywhere without maintaining a server. Zensys offers both.
+
+## Cloud payroll and HRMS software
+URL: https://zensys.in/service/cloud-based-software/
+
+Cloud payroll and HRMS software: mobile attendance, leave, appraisals, onboarding, full and final settlement and statutory compliance, accessible from anywhere.
+
+**Zensys Cloud Payroll** is online payroll and HR software for Indian businesses. It processes salaries, records attendance through a mobile app or biometric devices, manages leave, appraisals, onboarding and full and final settlement, and keeps PF, ESI, PT and TDS calculations up to date. It is accessible from anywhere and suits multi-branch and growing teams.
+
+- Mobile attendance app: Employees mark attendance from their phone in real time, useful for field staff and multiple locations.
+- Time and attendance: Works with biometric or online attendance systems and feeds working hours straight into payroll.
+- Cloud payroll processing: Salaries calculated automatically, in line with government statutory norms, with payslips for every employee.
+- Leave management: Employees apply for leave and managers approve it online. Balances update and flow into payroll.
+- Performance appraisal: A structured, transparent appraisal process kept alongside the employee’s record.
+- Onboarding: Collect new-joiner details and documents and set up salary structures from day one.
+- Full and final settlement: F&F calculated from attendance, leave and salary already in the system when someone leaves.
+- Statutory compliance: Labour law and statutory requirements applied and reported, reducing compliance risk.
+
+## Who it's for
+
+Cloud payroll suits growing companies, startups and businesses with branches, field staff or remote HR teams. It removes the need for an in-house server and gives managers access from wherever they are.
+
+## How we implement it
+
+1. **Requirement discussion** about your pay structure, locations and attendance methods.
+2. **Live demo** on a setup close to your own.
+3. **Setup and customisation** of salary heads, leave policies and approvals.
+4. **Data migration** of employee records and balances.
+5. **User training** for HR, managers and employees on the mobile app.
+6. **Go live**, with ongoing support from our team.
+
+Comparing options? See [on-premises vs cloud payroll](/blog/on-premise-vs-cloud-payroll-software-pick-the-right-for-business/).
+
+Q: What is cloud payroll software?
+A: Payroll and HR software that runs online. Authorised users log in from a browser or phone to process salaries, track attendance and leave, and download reports, without installing software or maintaining a server.
+
+Q: Can employees mark attendance from their phone?
+A: Yes. The mobile attendance app records attendance in real time and sends it straight to payroll. It is useful for field teams, branches and hybrid staff.
+
+Q: Does cloud payroll handle full and final settlement?
+A: Yes. When an employee leaves, the system calculates the settlement using the attendance, leave and salary records already on file.
+
+Q: Is cloud payroll suitable for small businesses and startups?
+A: Yes. There is no server to buy, setup is quick, and the system scales as you add employees and locations.
+
+Q: Is payroll data secure in the cloud?
+A: Access is controlled by user roles, and data is protected with encryption, backups and regular updates.
+
+Q: Is there an on-premises version?
+A: Yes. If you prefer to keep payroll on your own server, see [on-premises payroll software](/service/payroll-software-on-premises/).
+
+## Bulk SMS, OTP and transactional SMS
+URL: https://zensys.in/service/sms-software/
+
+Bulk SMS, OTP and transactional SMS for businesses in Chennai and across India. API integration with CRM and ERP, delivery reports and 24/7 support. SMS services since 2007.
+
+**Zensys SMS Software** is a messaging platform for businesses that need to send **transactional alerts, OTPs and promotional SMS**. It integrates with your CRM, ERP and applications so messages go out automatically, and a reporting dashboard shows delivery and failures. Zensys has delivered SMS services to corporates since 2007, with competitive pricing and 24/7 support.
+
+- System integration: Connect the SMS platform to your existing systems and send messages automatically from your workflows.
+- OTP and alerts: Instant one-time passwords and real-time alerts for logins, payments and account activity.
+- Marketing campaigns: Targeted promotional campaigns to boost customer engagement and brand visibility.
+- Reporting dashboard: Delivery, failures and campaign performance in one place, so you know what actually reached customers.
+- Secure, scalable platform: Built to handle high message volumes while keeping your data secure.
+- Affordable pricing: Competitive rates on both promotional and transactional SMS.
+
+## Who uses it
+
+Banks and financial services for OTPs and transaction alerts, retailers and e-commerce for order updates and offers, schools and colleges for fee and exam notices, hospitals for appointment reminders, and companies for internal alerts to employees and shift teams.
+
+## Why businesses choose Zensys for SMS
+
+- **Trusted by corporates** for bulk communication and customer engagement
+- **OTP and alert delivery** widely used for instant notifications
+- **Easy integrations** with applications, CRMs and ERPs
+- **Quick, reliable delivery** with industry-grade uptime
+- **Cost-effective** for both marketing and operational messages
+
+Q: What is the difference between transactional and promotional SMS?
+A: Transactional SMS is triggered by a customer action or system event, such as an OTP, order confirmation or payment alert. Promotional SMS is used for offers and marketing campaigns sent to a list of customers.
+
+Q: Can the SMS platform integrate with our CRM or ERP?
+A: Yes. The platform connects with CRMs, ERPs and other business applications so messages are sent automatically when something happens in your system.
+
+Q: Do we get delivery reports?
+A: Yes. The reporting dashboard shows delivered, pending and failed messages and campaign performance.
+
+Q: Is support available outside office hours?
+A: Yes. Zensys provides 24/7 support for its SMS service.
+
+Q: How long has Zensys provided SMS services?
+A: Zensys has delivered SMS services to corporates and individuals since 2007.
+
+## Clients
+
+Valeo, TAFE, Exide, Foxconn, Angel Broking, Casagrand, Cox & Kings, Vembu, B.S. Abdur Rahman University, Antony, Arinos, Arthamoney, Base, BMC, Broomfield, Butterfly, CADD Centre, CollabNet, ColorHomes, Dr. Gupta, Eanta, EDAC, EFX, Emaar Electricals, DSAC, CA Datacard, Emantras, Fastrack, Fulcrum, Giri, Hare, IEC Abroad, Greynium, Image, IMOP, IWIN, KfJ, KiKUWA, Krizano, Krizz, Link Multitech, Luftek, Lycatel, Magindhara, Minister White, Mold-Tek, Pesco-Beam, Pension Centre, Plintron, Rebar D&D, Shanthi Jewellery, Snap Fitness, Stam Interactive, Sundaram Health Centre, Sunmangala, Talema, Tiens, Traixtional, TVH, U, Ultra Designer Tiles, Unique Inflatables, United, Varity Services, Veggi Bazaar, Veryx, VGP Housing, Vista, VST Group, W2 Wealthzone, Wealth Advisors, Alcatel-Lucent
